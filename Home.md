@@ -6,7 +6,7 @@ Group project
 Syscall
  By: Julien Barbier
  Weight: 10
- Project to be done in teams of 2 people (your team: Jecinta Munyua, Joseph Mwangi)
+ Project to be done in teams of 2 people (your team: Joseph Mwangi)
  Project over - took place from Nov 1, 2023 6:00 AM to Nov 16, 2023 6:00 AM
  An auto review will be launched at the deadline
 In a nutshell…
